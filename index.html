@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Vincent van Gogh | Tribute</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <img src="assets/images/logo.jpg" alt="Logo" class="site-header__logo" />
+    <span class="site-header__text">
+      Tribute page to Vincent van Gogh
+    </span>
+  </header>
+
+  <!-- ================= COVER / BANNER ================= -->
+  <section class="cover">
+    <h1 class="cover__title">Vincent van Gogh</h1>
+
+    <nav class="cover__nav">
+      <a href="https://en.wikipedia.org/wiki/Vincent_van_Gogh" target="_blank">
+        Biography
+      </a>
+      <a href="https://www.vangoghmuseum.nl/en" target="_blank">
+        Van Gogh Museum
+      </a>
+      <a href="https://youtu.be/6PndwgJuF3g" target="_blank">
+        Starry Night (Video)
+      </a>
+    </nav>
+  </section>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+  <div class="hero__content">
+
+    <img
+      src="assets/images/sp.jpg"
+      alt="Vincent van Gogh self portrait"
+      class="hero__image"
+    />
+
+    <div class="hero__text">
+      <p class="hero__description">
+        Self-Portrait, 1889 (Nasjonalmuseet, Oslo)
+      </p>
+
+      <blockquote class="hero__quote">
+        “I put my heart and my soul into my work, and have lost my mind in the process.”
+      </blockquote>
+    </div>
+
+  </div>
+</section>
+
+  <!-- ================= GALLERY ================= -->
+  <article class="gallery">
+    <h2 class="gallery__heading">
+  The evolution of Van Gogh’s art
+</h2>
+
+    <div class="gallery__container">
+
+      <!-- BACK BUTTON -->
+      <button
+        class="gallery__nav gallery__nav--left"
+        onclick="prevSlide()"
+        aria-label="Previous artwork"
+      >
+        &#10094;
+      </button>
+
+      <!-- IMAGE + DESCRIPTION -->
+      <div class="gallery__content">
+        <img
+          id="galleryImage"
+          src="assets/images/1real.jpg"
+          alt="Van Gogh artwork"
+          class="gallery__image"
+        />
+
+        <div class="gallery__description">
+  <h4 id="galleryTitle"></h4>
+  <p id="galleryText"></p>
+   <p class="gallery__source">
+    Source:
+    <a id="gallerySource" href="#" target="_blank" rel="noopener noreferrer">
+      View reference
+    </a>
+  </p>
+</div>
+
+<div class="gallery__dots" id="galleryDots"></div>
+
+      </div>
+
+      <!-- NEXT BUTTON -->
+      <button
+        class="gallery__nav gallery__nav--right"
+        onclick="nextSlide()"
+        aria-label="Next artwork"
+      >
+        &#10095;
+      </button>
+
+    </div>
+  </article>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <p>All references are linked above.</p>
+  </footer>
+
+  <!-- ================= JS ================= -->
+  <script src="gallery.js"></script>
+
+</body>
+</html>
